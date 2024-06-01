@@ -1,0 +1,7 @@
+Flask
+pandas
+joblib
+transformers
+accelerate
+torch
+huggingface-cli 
