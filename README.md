@@ -66,7 +66,7 @@ ou exécuter la commande suivante :
 
 3. **Obtenir votre token d'acceès HuggingFace**
 
-*HuggingFace* est une plateforme nous permettant de téleécharger le modèle de langage utilisé pour ce projet (`TinyLLama`). Afin de teéleécharger le modeèle depuis leur plateforme en ligne, il est neécessaire de renseigner un token d'acceès. Ce dernier peut être obtenu en suivant les instructions suivantes :
+*HuggingFace* est une plateforme nous permettant de télécharger le modèle de langage utilisé pour ce projet (`TinyLLama`). Afin de télécharger le modèle depuis leur plateforme en ligne, il est neécessaire de renseigner un token d'acceès. Ce dernier peut être obtenu en suivant les instructions suivantes :
 
 - Créez un compte ou connectez-vous à [HuggingFace](https://huggingface.co/).
    - Allez sur votre [page de tokens d'accès](https://huggingface.co/settings/tokens).
